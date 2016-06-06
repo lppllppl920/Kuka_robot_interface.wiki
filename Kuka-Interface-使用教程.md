@@ -26,7 +26,7 @@ NDI控制部分主要具有的详细功能有：1.实时监测所有已激活端
 ![](https://github.com/lppllppl920/Kuka_robot_interface/blob/master/tutorial_interface_2.png)
 
 下图为校准Tool Center Point(TCP) 与标记物以及法兰的变换关系界面以及利用NDI进行反馈运动的机械臂控制界面：  
-1.ABC 2-Point Calibration用于校准TCP与标记物的完整变换关系和TCP与法兰的旋转关系 
+1.ABC 2-Point Calibration用于校准TCP与标记物的完整变换关系和TCP与法兰的旋转关系   
 该功能需要在NDI能够观察到主动标记物工具和持针装置的被动标记物，并且机械臂基坐标系和NDI坐标系的旋转关系得到校准。   
 校准TCP与标记物的完整变换关系功能需要利用一个主动标记物工具在NDI跟踪下标记三个点， 第一个点为持针装置出针口， 第二个点为入针口， 第三个点为针尖坐标系所在X-Y平面（由于Y轴未确定，所以随意指定某点确定针尖坐标系Y轴方向即可）。为了保证最大化减小NDI测量的随机误差，三个点位置均通过测量数十帧平均的方式进行记录。  
 校准TCP与法兰的旋转关系需要利用主动标记物工具指定针尖坐标系X轴上的一点，之后机械臂会将TCP平移至该点，完成校准工作，这种方式是KUKA使用手册自带的ABC 2-point method的校准原理。  
