@@ -34,5 +34,7 @@ NDI控制部分主要具有的详细功能有：1.实时监测所有已激活端
 法兰与标记物的平移关系校准需要KUKA与NDI旋转关系校准，法兰与TCP的平移关系校准除此之外还需要校准标记物与TCP的变换关系。  
 通过KUKA TCP Motion板块的第一个反馈运动方式，即可将标记物或TCP以指定KUKA姿态运动到指定NDI位置，然后利用XYZ 4-Point Calibration的记录功能记录4个不同法兰姿态使得标记物或TCP到达空间中同一点的机械臂状态，即可点击Calibrate进行校准。  
 注意如果要校准法兰与TCP的平移关系，需要选中NDI界面的标记物实时监测部分的名称为Use Marker TCP Transform 的选项，这样NDI监测的机械臂位置才是TCP而不是标记物坐标系原点。  
+![](https://github.com/lppllppl920/Kuka_robot_interface/blob/master/tutorial_interface_3.png)
+![](https://github.com/lppllppl920/Kuka_robot_interface/blob/master/tutorial_interface_4.png)
 
 
